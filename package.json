@@ -71,6 +71,7 @@
     "wrap-ansi": "7.0.0"
   },
   "resolutions": {
+    "semver": "7.8.6",
     "shell-quote": "^1.11.0",
     "ajv": "^8.18.0",
     "bn.js": "^5.2.3",
