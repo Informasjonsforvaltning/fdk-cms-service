@@ -1,4 +1,12 @@
 #!/bin/sh
+if [ "$DISCARD_MAIL" = "true" ]; then
+  printf '#!/bin/sh\ncat > /dev/null\n' > /usr/local/bin/discard-mail
+  chmod 755 /usr/local/bin/discard-mail
+  ln -sf /usr/local/bin/discard-mail /usr/bin/sendmail
+  ln -sf /usr/local/bin/discard-mail /usr/sbin/sendmail
+  exit 0
+fi
+
 ln -sf /usr/bin/msmtp /usr/bin/sendmail
 ln -sf /usr/bin/msmtp /usr/sbin/sendmail
 
