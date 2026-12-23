@@ -1,0 +1,28 @@
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  labels:
+    app: fdk-cms-service-claim0
+  name: fdk-cms-service-claim0
+spec:
+  storageClassName: ""
+  volumeName: fdk-dev-staging-strapi
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 10G
+---
+kind: PersistentVolume
+apiVersion: v1
+metadata:
+  name: fdk-dev-staging-strapi
+spec:
+  storageClassName: ""
+  capacity:
+    storage: 10G
+  accessModes:
+    - ReadWriteOnce
+  gcePersistentDisk:
+    pdName: fdk-dev-staging-strapi
+    fsType: ext4

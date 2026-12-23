@@ -1,0 +1,28 @@
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  labels:
+    app: fdk-cms-service-claim0
+  name: fdk-cms-service-claim0
+spec:
+  storageClassName: ""
+  volumeName: fdk-prod-cms-service
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 50G
+---
+kind: PersistentVolume
+apiVersion: v1
+metadata:
+  name: fdk-prod-cms-service
+spec:
+  storageClassName: ""
+  capacity:
+    storage: 50G
+  accessModes:
+    - ReadWriteOnce
+  gcePersistentDisk:
+    pdName: fdk-prod-cms-service
+    fsType: ext4
