@@ -110,7 +110,7 @@
     "vite": "^6.4.6",
     "fast-uri": "^3.1.9",
     "postcss": "^8.5.18",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "ws": "^8.23.0",
     "uuid": "^11.1.1",
     "js-yaml": "^4.3.2",
